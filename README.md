@@ -63,6 +63,7 @@ Deep-dive into all 20 NY/CT store locations, Top 10 product subcategories, state
 | :--- | :--- |
 | `Colak_capstone3.pbix` | Final Power BI Desktop report |
 | `README.md` | Project documentation and walkthrough video link |
+| `Colak_Capstone3_presentation.pptx` | Project presentation |
 
 ---
 
