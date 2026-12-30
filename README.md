@@ -6,7 +6,7 @@ Assigned Territory: East Region — New York & Connecticut (Director: Ana Jilani
 
 Time Period: 2022–2025
 
-Video Walkthrough: [Add your 10-minute video recording link here]
+Video Walkthrough: [https://drive.google.com/file/d/1oP-dj5U-s_lOHdbLMEGs28ID8ZX8_E1T/view?usp=sharing]
 
 Project Overview
 
